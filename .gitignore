@@ -1,0 +1,19 @@
+# 构建产物不入库
+web/
+assets/
+*.js.map
+!scripts/*.js
+
+# 临时与日志
+*.log
+*.tmp
+__pycache__/
+*.pyc
+
+# 本地环境
+.env
+.venv/
+
+# 系统
+.DS_Store
+Thumbs.db
